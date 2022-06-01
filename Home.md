@@ -13,3 +13,6 @@
 
 ### Nurse Survey Dashboard
 
+National survey provided by HunterSeven documented nurses in private healthcare and their knowledge of veterans issues.
+
+[Ethan Lang](https://www.linkedin.com/in/ethan-lang/) developed [this dashboard](https://public.tableau.com/app/profile/ethan.lang/viz/HunterSevenFoundation-NurseSurvey/HunterSevenFoundation-NurseSurvey) to communicate key findings from the survey for HunterSeven.
