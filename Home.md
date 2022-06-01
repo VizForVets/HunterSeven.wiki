@@ -9,7 +9,7 @@
 
 [HunterSeven Website](https://hunterseven.org/)
 
-## Projects
+## Deliverables
 
 ### Nurse Survey Dashboard
 
