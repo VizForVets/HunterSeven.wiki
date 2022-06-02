@@ -1,2 +1,3 @@
-
-<img src="https://user-images.githubusercontent.com/103294367/171528358-f60c2b3d-56cd-4b07-9446-e08accb9b179.png" style="border-radius:50%">
+<a href="https://www.linkedin.com/groups/12173027/">
+   <img src="https://user-images.githubusercontent.com/103294367/171529049-6ef28f7b-b049-4ea0-8a00-a6da9f46c732.png">
+</a>
