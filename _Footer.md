@@ -6,5 +6,6 @@
    </a> <a href="https://app.slack.com/client/TL6K54QLA">
    <img src="https://user-images.githubusercontent.com/103294367/171529912-b41bb56e-53e1-4207-b15f-3a7c95b2b6ac.png" style="padding-right:20px;">
    </a>    <a href="https://usergroups.tableau.com/veteransadvocacytableauusergroup">
-   <img src="https://user-images.githubusercontent.com/103294367/171530409-2c954f08-0b07-440c-82bb-afeb1823b532.png">
+   <img src="https://user-images.githubusercontent.com/103294367/171531195-1784901b-5c03-44c9-b932-4e0e7bce29e9.png">
 </a> 
+
