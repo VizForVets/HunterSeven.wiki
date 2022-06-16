@@ -1,6 +1,6 @@
 # SITUATION
 
-Ethan Lang's deep dive into the nurse survey data provided by the Hunter Seven Foundation had a key finding: "Lack of education on veteran-related illnesses and risks leads to misdiagnosis or improper preventative care in the private healthcare industry."
+[Ethan Lang's deep dive](https://public.tableau.com/app/profile/ethan.lang/viz/HunterSevenFoundation-NurseSurvey/HunterSevenFoundation-NurseSurvey) into the nurse survey data provided by the Hunter Seven Foundation had a key finding: "Lack of education on veteran-related illnesses and risks leads to misdiagnosis or improper preventative care in the private healthcare industry."
 
 Essentially, a large share of veterans seeks all their medical are outside of the walls of the Department of Veterans Affairs. Because of this, nurses in the private sector may not have the knowledge to address all of the unique needs of the veterans community, like traumatic brain injury and exposure to toxins.
 
