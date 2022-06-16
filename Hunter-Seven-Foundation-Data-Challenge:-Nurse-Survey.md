@@ -6,14 +6,14 @@ Essentially, a large share of veterans seeks all their medical are outside of th
 
 This is an important point to make, but there may be others to make given all the data that was provided by Hunter Seven.
 
-# MISSION
+## MISSION
 
 Your mission is to review the data and the [dashboard](https://public.tableau.com/app/profile/ethan.lang/viz/HunterSevenFoundation-NurseSurvey/HunterSevenFoundation-NurseSurvey) and attempt to do one of two things (or even both):
 
 * If you can see something in the data that is worth telling that was not told, tell it in a dashboard!
 * If you think there is another way to visually tell the story that Ethan highlighted, reviz it!
 
-# EXECUTION
+## EXECUTION
 
 You can use any tools at your disposal. The final product should be published as a dashboard to Tableau Public with the following hashtag in the details:
 
@@ -21,10 +21,10 @@ You can use any tools at your disposal. The final product should be published as
  
 
 
-#ADMINISTRATION
+## ADMINISTRATION
 
 If you run into any issues or want to discuss the challenge, message us in Slack!
 
-#COMMAND & SIGNAL
+## COMMAND & SIGNAL
 
 Once published, post to Twitter and/or LinkedIn with that same hashtag (#H7_NURSE_CHALLENGE) and @mention any of the Veterans Advocacy TUG Leads.
