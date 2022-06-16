@@ -8,7 +8,7 @@ Ethan Lang's deep dive into the nurse survey data provided by the Hunter Seven F
 
 Essentially, a large share of veterans seeks all their medical are outside of the walls of the Department of Veterans Affairs. Because of this, nurses in the private sector may not have the knowledge to address all of the unique needs of the veterans community, like traumatic brain injury and exposure to toxins.
 
-This is an important point to make, but there may be others to make given all the data that was provided by Hunter Seven.
+This is an important point to make, but there may be others to make given all the data that were provided by Hunter Seven.
 
 ## MISSION
 
