@@ -17,7 +17,8 @@ Your mission is to review the data and the [dashboard](https://public.tableau.co
 
 You can use any tools at your disposal. The final product should be published as a dashboard to Tableau Public with the following hashtag in the details:
 
-&#35;H7_NURSE_CHALLENGE
+&#35; H7_NURSE_CHALLENGE
+ 
 
 
 #ADMINISTRATION
